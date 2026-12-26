@@ -1,0 +1,10 @@
+{
+  "model": "XGBoost",
+  "metrik": {
+    "accuracy": 0.773,
+    "precision": 0.556,
+    "recall": 0.719,
+    "f1": 0.627,
+    "roc_auc": 0.844
+  }
+}
